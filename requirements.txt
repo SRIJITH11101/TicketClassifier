@@ -1,0 +1,13 @@
+# --- Core Frameworks ---
+fastapi
+uvicorn[standard]
+
+# --- Machine Learning ---
+scikit-learn
+joblib
+sentence-transformers
+
+# --- Deep Learning Backend (CPU only) ---
+torch==2.3.0+cpu
+-f https://download.pytorch.org/whl/torch_stable.html
+
